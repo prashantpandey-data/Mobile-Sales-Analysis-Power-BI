@@ -23,6 +23,7 @@ The objective of this project is to analyze mobile sales performance, customer b
 7. Analyzed sales trends and business performance.
 
 ## 📊 Dashboard Preview
+![Mobile Sales Dashboard](./Mobile_Sales_Dashboard.png)
 
 ![Mobile Sales Dashboard](Mobile_Sales_Dashboard.png)
 
