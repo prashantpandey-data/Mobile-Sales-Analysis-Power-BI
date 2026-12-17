@@ -10,7 +10,6 @@ The objective of this project is to analyze mobile sales performance, customer b
 
 - Microsoft Excel
 - Power BI
-- Power Query (if used)
 
 ## 📂 Project Workflow
 
@@ -23,9 +22,8 @@ The objective of this project is to analyze mobile sales performance, customer b
 7. Analyzed sales trends and business performance.
 
 ## 📊 Dashboard Preview
-![Mobile Sales Dashboard](./Mobile_Sales_Dashboard.png)
 
-![Mobile Sales Dashboard](Mobile_Sales_Dashboard.png)
+![Mobile Sales Dashboard](./Mobile_Sales_Dashboard.png)
 
 ## 📈 Key Performance Indicators (KPIs)
 
@@ -79,4 +77,5 @@ Aspiring Data Analyst
 **GitHub:** [prashantpandey-data](https://github.com/prashantpandey-data)
 
 ---
+
 ⭐ If you find this project useful, feel free to explore the repository!
