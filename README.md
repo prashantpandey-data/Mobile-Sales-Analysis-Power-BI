@@ -7,6 +7,10 @@
 This project focuses on analyzing mobile sales data to understand sales performance, customer ratings, payment methods, popular mobile brands and daily sales trends.
 
 
+## Dashboard Preview
+
+![Mobile Sales Dashboard](Mobile_Sales_Dashboard.png)
+
 
 \## Tools Used
 
