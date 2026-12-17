@@ -1,98 +1,81 @@
-\# Mobile Sales Analysis \& Power BI Dashboard
+# 📱 Mobile Sales Analysis & Power BI Dashboard
 
+## 📌 Project Overview
 
+This is an end-to-end Data Analytics project focused on analyzing mobile sales data using Microsoft Excel and Power BI.
 
-\## Project Overview
+The objective of this project is to analyze mobile sales performance, customer behavior, payment preferences, popular mobile brands, and sales trends through an interactive dashboard.
 
-This project focuses on analyzing mobile sales data to understand sales performance, customer ratings, payment methods, popular mobile brands and daily sales trends.
+## 🛠️ Tools & Technologies
 
+- Microsoft Excel
+- Power BI
+- Power Query (if used)
 
-## Dashboard Preview
+## 📂 Project Workflow
+
+1. Imported raw mobile sales data into Excel.
+2. Performed data cleaning and preprocessing.
+3. Standardized weekday names.
+4. Prepared the dataset for analysis.
+5. Imported the prepared data into Power BI.
+6. Created an interactive Power BI dashboard.
+7. Analyzed sales trends and business performance.
+
+## 📊 Dashboard Preview
 
 ![Mobile Sales Dashboard](Mobile_Sales_Dashboard.png)
 
+## 📈 Key Performance Indicators (KPIs)
 
-\## Tools Used
+- Total Sales
+- Total Quantity
+- Total Transactions
+- Average Transaction Value
 
-\- Microsoft Excel
+## 🔍 Analysis Performed
 
-\- Power BI
+- City-wise Sales Analysis
+- Day-wise Quantity Trends
+- Customer Rating Distribution
+- Payment Method Analysis
+- Mobile Brand Performance
+- Mobile Model-wise Sales
+- Daily Sales Trends
+- Monthly Sales Analysis
 
-\- Power Query (where applicable)
+## 📁 Project Files
 
+| File Name | Description |
+|---|---|
+| Mobile_Sales_Raw_Data.xlsx | Original raw dataset |
+| Mobile_Sales_Cleaned.xlsx | Cleaned dataset |
+| Mobile_Sales_Complete_Project_Data.xlsx | Complete project data and cleaning process |
+| Mobile_Sales_Analysis_Dashboard.pbix | Power BI dashboard file |
+| Mobile_Sales_Dashboard.png | Dashboard screenshot |
+| Mobile_Sales_Dashboard_Demo.mp4 | Dashboard demonstration video |
+| README.md | Project documentation |
 
+## 💡 Key Learnings
 
-\## Project Workflow
+- Data Cleaning and Preprocessing
+- Data Analysis using Excel
+- Data Visualization using Power BI
+- KPI Development
+- Interactive Dashboard Creation
+- Business Insights and Reporting
 
-1\. Imported raw mobile sales data into Excel.
+## 🎯 Project Objective
 
-2\. Performed data cleaning and preprocessing.
+To transform raw mobile sales data into meaningful business insights that help understand sales performance and customer purchasing patterns.
 
-3\. Standardized weekday names.
+## 👨‍💻 Author
 
-4\. Prepared data for analysis.
+**Prashant Pandey**
 
-5\. Imported the data into Power BI.
+Aspiring Data Analyst
 
-6\. Created an interactive dashboard to analyze sales performance.
+**GitHub:** [prashantpandey-data](https://github.com/prashantpandey-data)
 
-
-
-\## Dashboard Features
-
-\- Total Sales
-
-\- Total Quantity
-
-\- Total Transactions
-
-\- Average Transaction Value
-
-\- City-wise Sales Analysis
-
-\- Daily Quantity Trends
-
-\- Customer Rating Analysis
-
-\- Payment Method Analysis
-
-\- Brand and Mobile Model Sales
-
-\- Day-wise Sales Trends
-
-\- Monthly Filtering
-
-
-
-\## Project Files
-
-\- Mobile\_Sales\_Raw\_Data.xlsx
-
-\- Mobile\_Sales\_Cleaned.xlsx
-
-\- Mobile\_Sales\_Complete\_Project\_Data.xlsx
-
-\- Mobile\_Sales\_Dashboard.png
-
-\- Mobile\_Sales\_Dashboard\_Demo.mp4
-
-
-
-\## Key Learning
-
-\- Data Cleaning
-
-\- Data Preparation
-
-\- Data Analysis
-
-\- Data Visualization
-
-\- Interactive Dashboard Development
-
-
-
-\## Conclusion
-
-This project helped me develop practical skills in Excel data preparation and Power BI dashboard development.
-
+---
+⭐ If you find this project useful, feel free to explore the repository!
